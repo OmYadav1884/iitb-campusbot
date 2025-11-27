@@ -1,0 +1,51 @@
+id,title,category,text,lat,lon
+1,Central Library,library,"The Central Library is located next to the Main Building. Timings: Monday to Friday 8:00 AM–10:00 PM, Saturday–Sunday 8:00 AM–6:00 PM. Facilities include reading halls, book borrowing, reference section, digital archives, journals, and research databases.",19.1335,72.9131
+2,IITB Hospital,facility,"The IIT Bombay Hospital is located opposite SAC. 24×7 emergency services. OPD timings: 9:00 AM–1:00 PM and 4:00 PM–7:00 PM. Facilities include general consultation, emergency ward, diagnostics, and pharmacy.",19.1329,72.9137
+3,Main Building,campus,"The Main Building houses administrative offices including the Academic Office, Financial Office, and Director’s Office. It is the central landmark on campus and adjacent to the Central Library.",19.1332,72.9133
+4,Academic Office,office,"Located on the first floor of the Main Building. Handles all academic processes: registration, transcripts, grade sheets, course additions/drops, and examination coordination. Email: ugadmissions@iitb.ac.in",19.1332,72.9133
+5,SAC - Student Activity Centre,facility,"SAC is located opposite IITB Hospital. Facilities include indoor badminton courts, table tennis rooms, music room, dance room, gymnasium, council rooms and practice halls for cultural clubs.",19.1328,72.9138
+6,Hostel 1,hostel,"Hostel 1 is one of the oldest hostels located near the hillside area. Facilities include a mess, canteen, reading room, TV room and sports rooms. Close to Hostels 2 and 3.",19.1319,72.9148
+7,Hostel 2,hostel,"Hostel 2 is located in the hill-top region near Hostel 1. Known for its cultural activities. Has a mess, canteen, and recreational facilities. Close to Sameer Hill trail.",19.1316,72.9145
+8,Hostel 3,hostel,"Hostel 3 is centrally located near the Gymkhana grounds. Facilities include mess, canteen (open till 11 PM), sports rooms, and common room. Nearest landmarks: Gymkhana and Hostel 4.",19.1323,72.9141
+9,Hostel 4,hostel,"Hostel 4 is located on the lakeside. Known for vibrant sports culture. Canteen open 7 AM–11 PM. Close to Hostels 5 and 3.",19.1330,72.9140
+10,Hostel 5,hostel,"Hostel 5 is a lakeside hostel located near Sameer Hill Road. Facilities include mess hall, study rooms and recreational areas. Nearest landmarks: Hostel 4 and Hostel 6.",19.1333,72.9144
+11,Hostel 6,hostel,"Hostel 6 is located near the lakeside and adjacent to Hostel 5. It has a mess, reading room, and sports spaces. Close to Infinity Corridor and MB.",19.1336,72.9145
+12,Hostel 7,hostel,"Hostel 7 is located in the H7–H8 belt, near the hillside region. Facilities include mess, canteen, sports rooms and bike parking.",19.1321,72.9154
+13,Hostel 8,hostel,"Hostel 8 is close to Hostel 7 near the hillside region. Known for its vibrant culture and sports. The canteen operates until late evening.",19.1320,72.9157
+14,Hostel 9,hostel,"Hostel 9 is located near the Academic Area and is home to many PG students. It has a spacious mess and a well-stocked canteen.",19.1328,72.9125
+15,Hostel 10,hostel,"Hostel 10 is a girls’ hostel located near the hillside. Facilities include a spacious mess, recreational area, and gym. Nearest to Hostel 11.",19.1321,72.9117
+16,Hostel 11,hostel,"Hostel 11 is located near the Sports Complex. Known for its active sports culture. Facilities include a mess, canteen and indoor sports rooms.",19.1316,72.9120
+17,Hostel 12,hostel,"Hostel 12 is located near the green belt of IITB. Primarily houses research scholars. Good reading room and mess facilities.",19.1341,72.9128
+18,Hostel 13,hostel,"Hostel 13 is located beside Hostel 12. Houses PG students. Known for calm atmosphere and productive environment.",19.1341,72.9129
+19,Hostel 14,hostel,"Hostel 14 is located near the lakeside and is one of the newer hostels. Spacious rooms and modern facilities. Close to Hostel 15.",19.1348,72.9132
+20,Hostel 15,hostel,"Hostel 15 is located near the lakeside and houses undergraduate students. Modern architecture and good common rooms.",19.1350,72.9130
+21,Hostel 16,hostel,"Hostel 16 is located near the hillside region adjacent to Hostel 15. Facilities include study rooms and indoor games areas.",19.1354,72.9130
+22,Hostel 17,hostel,"Hostel 17 is a girls’ hostel near the hillside belt. Equipped with a mess, canteen, reading rooms, and fitness facilities.",19.1358,72.9126
+23,Hostel 18,hostel,"Hostel 18 is located near the Bus Depot. Known for its well-maintained mess and modern infrastructure.",19.1361,72.9136
+24,Sameer Hill,campus,"Sameer Hill is a popular trekking and jogging spot inside IITB campus. Accessible from Hostel 2 and Hostel 5 region.",19.1339,72.9148
+25,Gymkhana Grounds,sports,"IITB's Gymkhana Ground hosts athletics, football, and mass sports events. Located between Hostels 3 and 4.",19.1327,72.9143
+26,Sports Complex,sports,"The Sports Complex near Hostel 11 includes squash courts, badminton courts, track, cricket nets and football field.",19.1318,72.9121
+27,Swimming Pool,sports,"The IITB swimming pool is located inside the Sports Complex area. Open morning and evening slots for students and staff.",19.1319,72.9118
+28,Gulmohar Canteen,canteen,"Gulmohar (GMC) is a popular canteen next to the Main Building. Serves breakfast, South Indian meals and juices. Timings: 8 AM–10 PM.",19.1330,72.9132
+29,Hostel 3 Canteen,canteen,"Located inside Hostel 3. Open 7 AM–11 PM. Serves snacks, meals, chai, coffee, and juices.",19.1323,72.9141
+30,CCD at VMCC,canteen,"Cafe Coffee Day outlet inside VMCC. Popular for coffee and snacks. Open during academic hours.",19.1338,72.9128
+31,Campus Bus Service,transport,"Campus shuttle buses run every 15 minutes from 7 AM–10 PM connecting Hostels, Main Gate, Academic Area and Hospital.",19.1329,72.9137
+32,Auto Stand - Main Gate,transport,"Autos available at Main Gate for travel within and outside campus. Common pickup point for visitors.",19.1322,72.9137
+33,Main Gate (IITB),campus,"Main Gate is the primary entrance to IITB campus. Adjacent to security office, auto stand, and bus stop.",19.1319,72.9140
+34,Lake Side,campus,"Powai Lake borders the southern part of IITB campus. Popular for walking and evening relaxation.",19.1338,72.9139
+35,VMCC Building,campus,"VMCC hosts lecture halls, auditoriums, and academic events. Located near the YP Gate and IRCC.",19.1337,72.9127
+36,IRCC Office,office,"Industrial Research & Consultancy Centre handles sponsored research, MoUs, and patents. Located near VMCC.",19.1338,72.9127
+37,YP Gate,campus,"Y-Point Gate is commonly used for access to VMCC, Lecture Hall Complex and parking areas.",19.1339,72.9124
+38,Lecture Hall Complex,campus,"LHC contains multiple lecture halls (LH101, LH102 etc.) and tutorial rooms. Located near VMCC.",19.1339,72.9124
+39,Convocation Hall,campus,"Convocation Hall is used for institute events, talks and department orientations. Located near Main Building.",19.1334,72.9130
+40,Research Park,campus,"IITB Research Park hosts startups and industry-linked labs. Located near the SEEPZ entrance.",19.1362,72.9122
+41,Sameer Guest House,facility,"Guest house for visitors and institute guests. Located near the hillside region close to Hostel 1.",19.1318,72.9146
+42,Academic Workshops (WS1),facility,"Workshop complex containing fabrication labs and machine rooms. Located near Mechanical Engineering Department.",19.1330,72.9119
+43,Electrical Engineering Department,academic,"EE Department located near VMCC. Contains labs, classrooms, and research facilities.",19.1335,72.9121
+44,Computer Science Department,academic,"CSE Department located near the VMCC–IRCC belt. Known for high-end labs and MLC–AI research groups.",19.1336,72.9120
+45,Chemical Engineering Department,academic,"Chemical Engineering Dept near LHC. Houses process labs, fluid mechanics labs and computational facilities.",19.1337,72.9129
+46,Mechanical Engineering Department,academic,"Mechanical Engg Dept near LHC and central workshop area. Contains thermal labs and machine labs.",19.1332,72.9128
+47,SJMSOM,academic,"Shailesh J. Mehta School of Management located near the green belt road. Hosts MBA programs and executive education.",19.1350,72.9126
+48,BioSciences Department,academic,"Biosciences & Bioengineering department located near the hillside belt. Contains research labs and biotech facilities.",19.1352,72.9129
+49,Techfest Office,office,"Techfest Office located inside the SAC area. Handles annual technology festival operations and logistics.",19.1328,72.9138
+50,Mood Indigo Office,office,"Mood Indigo Office located near the SAC–Hospital belt. Manages cultural festival planning, workshops, and concerts.",19.1330,72.9136
